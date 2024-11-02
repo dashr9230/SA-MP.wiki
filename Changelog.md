@@ -13,7 +13,7 @@
 * An hourglass icon will now appear beside paused players' nametags (can be toggled with /nametagstatus).
 * Car colours 128-255 have been replaced with some more exotic colours. Some colours in this range were previously usable, but most were the same colour and not synced. The entire colour set has been revamped.
 
-## Version 0.3e
+### Version 0.3e
 **Release Date:** 08/05/2012
 
 * Many minor bug fixes including security updates.
@@ -25,7 +25,7 @@
 * Text functions for creating custom signs.
 * Servers have the ability to enable the mouse cursor so you can click on images/text.
 
-## Version 0.3d
+### Version 0.3d
 **Release Date:** 01/12/2011
 
 * Support for Shoutcast/Icecast audio streams.
@@ -37,7 +37,7 @@
 * Moving objects can now rotate smoothly.
 * Many new scripting functions and callbacks for SA-MP servers.
 
-## Version 0.3c
+### Version 0.3c
 **Release Date:** 29/12/2010
 
 * A redesigned car license plate system
@@ -50,7 +50,7 @@
 * Font colour changing in the chat and dialog boxes
 * Quite a few server scripting improvements and bug fixes also
 
-## Version 0.3b
+### Version 0.3b
 **Release Date:** 21/08/2010
 
 Client:
@@ -88,7 +88,7 @@ Server:
 * NPCs can now record custom set animations
 * Increased PVar lookup speed
 
-## Version 0.3a
+### Version 0.3a
 **Release Date:** 17/10/2009
 
 * Up to 500 players per server and up to 2000 vehicles.
